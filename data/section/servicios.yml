@@ -1,0 +1,16 @@
+name: Servicios
+# bi: /u/asistir.jpg
+boxes:
+- title: '{{ get services.title }}'
+  icon: local_hospital
+  box:
+    cols: 3
+    gap_vs: 3
+    color: white
+    line: true
+    inset: true
+    gray: true
+    ratio: 3/2
+  get:
+  - from: services.boxes
+    to: boxes

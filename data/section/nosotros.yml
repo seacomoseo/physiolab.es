@@ -1,0 +1,20 @@
+name: Nosotros
+size: md
+boxes:
+- title: '{{ get we.title }}'
+  icon: info
+  box:
+    cols: 5
+    gap_vs: 3
+    align_y: center
+    title: null
+    caps: true
+    line: true
+  boxes:
+  - fit: 2
+    img: /u/ella.jpg
+  - fit: 3
+    align: left
+    get:
+    - from: we.md
+      to: md

@@ -1,0 +1,20 @@
+menu:
+  img: /u/base/logo-simple.svg
+  items:
+  - label: Pedir cita
+    url: https://citas.physiolab.es/
+    btn: cta
+    lock: true
+footer:
+  color: cta-dark
+  space: 2
+  dots:
+  - url: https://www.instagram.com/physiolab_fisioterapia/
+  - url: https://g.page/r/CU-EHorUPyDQEAI
+  md: |
+    - ::copyright::        {{< internal-link index >}}
+    - ::balance::          {{< internal-link legal >}}
+    - ::encrypted::        {{< internal-link privacy >}}
+    - ::cookie::           {{< internal-link cookies >}}
+    - ::brand:seacomoseo:: {{< i18n web_design >}} [seacomoseo.com](https://seacomoseo.com/)
+    {.list-inline}

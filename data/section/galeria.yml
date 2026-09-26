@@ -1,0 +1,34 @@
+name: Galería
+boxes:
+- title: '{{ get galery.title }}'
+  icon: photo_camera
+  gallery:
+    cols: 6
+    ratio: 1/1
+    gray: true
+    btn: hide
+  imgs:
+  - /u/bebe.jpg
+  - /u/instalasion.jpg
+  - /u/osteopatia.jpg
+  - /u/fisioterapia.jpg
+  - /u/ejercicios.jpg
+  - /u/yoga-pilates.jpg
+  - /u/nosotros.jpg
+  - /u/lesiones.jpg
+  - /u/pilat.jpg
+  - /u/hipo.jpg
+  - /u/pediatrica.jpg
+  - /u/physio.jpg
+  - /u/asistir.jpg
+  - /u/osteopatia.jpg
+  - /u/maquina.jpg
+  - /u/phy.jpg
+  - /u/gallery.jpg
+  - /u/baby.jpg
+  - /u/clase.jpg
+  - /u/espalda.jpg
+  - /u/pareja.jpg
+  - /u/piernas.jpg
+  - /u/pelota.jpg
+  - /u/phy.jpg

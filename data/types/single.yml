@@ -1,0 +1,18 @@
+title: Páginas Únicas
+base: single
+weight: 0
+tpl:
+  menu:
+    logo: false
+    size: lg
+  section:
+  - color: main-dark
+    bi: /u/fondo.webm
+    scroll: fix
+    alpha: 0.6
+    size: lg
+    div: brush
+  - div_x: true
+    div_y: true
+    color: main-light
+    bi: hide

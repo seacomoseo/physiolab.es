@@ -1,0 +1,16 @@
+@use 'css/variables';
+
+#body-home #hero {
+  blockquote {
+    animation: show-from .75s 2.5s both;
+  }
+}
+.step__fig {
+  background-color: variables.$cta;
+}
+.step__icon {
+  color: variables.$white;
+}
+.review__icon {
+  color: variables.$cta;
+}

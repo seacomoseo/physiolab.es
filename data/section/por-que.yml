@@ -1,0 +1,11 @@
+name: ¿Por qué nosotros?
+boxes:
+- title: '{{ get why.title }}'
+  icon: auto_awesome
+  step:
+    line: true
+    hs: 6
+    hs_vs: 4
+  get:
+  - from: why.steps
+    to: steps

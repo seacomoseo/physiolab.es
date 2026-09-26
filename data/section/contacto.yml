@@ -1,0 +1,55 @@
+name: Contacto
+menu_btn: main
+div_y: false
+boxes:
+- title: '{{ get contact.title }}'
+  icon: send
+  box:
+    cols: 2
+  boxes:
+  - when:
+    - days: '{{ get contact.days }}'
+      hours: 8:00 - 20:00
+    links:
+    - type: custom
+      label: '{{ get contact.request }}'
+      url: https://citas.physiolab.es/
+      icon: calendar_month
+      full: true
+    - type: whatsapp
+      label: 604 39 78 63
+      icon: brand:whatsapp-o
+    - type: phone
+      label: 604 39 78 63
+      btn: main
+    - type: mail
+      label: physiolab.fisioterapia@gmail.com
+      btn: such
+    - type: address
+      label: Calle Vereda de San Félix, 64, 30300 Cartagena, Murcia
+      anchor: Physiolab - Clínica de Fisioterapia y Osteopatía en Cartagena, Calle Vereda de San Félix, 64, 30300 Cartagena, Murcia
+      btn: turn
+    inputs:
+    - type: text
+      name: Nombre
+      label: '{{ get contact.name }}'
+      req: true
+    - type: mail
+      name: Email
+      label: '{{ get contact.mail }}'
+      req: true
+    - type: phone
+      name: Teléfono
+      label: '{{ get contact.phone }}'
+      req: true
+    - type: mail
+      name: Horario
+      label: '{{ get contact.schedule }}'
+      req: true
+    - type: area
+      name: Mensaje
+      label: '{{ get contact.message }}'
+      req: true
+  - geos:
+    - type: point
+      geo: '{"type":"Point","coordinates":[-0.9884090, 37.6295250]}'

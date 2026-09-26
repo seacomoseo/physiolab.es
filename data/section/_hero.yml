@@ -1,0 +1,7 @@
+name: Hero
+full: true
+boxes:
+- img: /u/base/logo-animation.svg
+  md: |
+    > {{ get hero.sub }}
+  hanchor: '{{ get hero.hanchor }}'

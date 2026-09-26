@@ -1,0 +1,9 @@
+name: Frase
+color: cta-dark
+boxes:
+- align: center
+  get:
+  - from: phrase.hanchor
+    to: hanchor
+  - from: phrase.md
+    to: md

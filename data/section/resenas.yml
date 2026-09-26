@@ -1,0 +1,14 @@
+name: Reseñas
+boxes:
+- title: '{{ get reviews.title }}'
+  icon: reviews
+- review:
+    color: white
+    slider: true
+    cols: 3
+  get:
+  - from: reviews.items
+    to: reviews
+- boxes:
+  - md: |
+      [[::star:: {{ get reviews.label }}]](https://g.page/r/CU-EHorUPyDQEAI/review "[nofollow]")
