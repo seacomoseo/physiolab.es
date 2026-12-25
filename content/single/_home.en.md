@@ -19,7 +19,7 @@ org:
   sum: Clínica de Fisioterapia y Osteopatía en Cartagena
   legal: Physiolab
   nif: 23056895Q
-  mail: null
+  mail: physiolab.fisioterapia@gmail.com
   logo: /u/base/poster.svg
   imgs:
   - /u/phy.jpg
@@ -89,7 +89,7 @@ tpl:
 
 
 hero:
-  hanchor: Physiotherapy and Osteopathy Clinic in Cartagena, Costa Rica
+  hanchor: Physiotherapy and Osteopathy Clinic in Cartagena
   sub: Creating Health and Wellness
 we:
   title: We
@@ -139,7 +139,7 @@ why:
     title: A Community of Care and Support
     md: More than a clinic, we are a community of care and support. We work closely with you to set realistic and achievable goals and accompany you every step of the way to your recovery and lasting wellness.
 galery:
-  title: Galería
+  title: Gallery
 reviews:
   title: Reviews
   label: More reviews

@@ -19,7 +19,7 @@ org:
   sum: Clínica de Fisioterapia y Osteopatía en Cartagena
   legal: Physiolab
   nif: 23056895Q
-  mail: null
+  mail: physiolab.fisioterapia@gmail.com
   logo: /u/base/poster.svg
   imgs:
   - /u/phy.jpg

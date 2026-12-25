@@ -42,7 +42,7 @@ boxes:
       name: Teléfono
       label: '{{ get contact.phone }}'
       req: true
-    - type: mail
+    - type: text
       name: Horario
       label: '{{ get contact.schedule }}'
       req: true

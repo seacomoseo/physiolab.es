@@ -1,4 +1,5 @@
 name: Galería
+id: galeria
 boxes:
 - title: '{{ get galery.title }}'
   icon: photo_camera
